@@ -1,0 +1,34 @@
+{
+  "mode": "WAVES-style Gaussian Shading benchmark",
+  "clean_similarity": 747.9001796337424,
+  "num_attacks": 26,
+  "excluded_attacks": [
+    "4x_regen_kl_vae",
+    "adv_cls_wm1_wm2_0.04_200_warm",
+    "kl_vae"
+  ],
+  "parameters": {
+    "image_path": "C:\\Users\\ladha\\Desktop\\thesis\\wavesPipeline\\svd\\original.png",
+    "runs": 10,
+    "run_index": 8,
+    "seed": 49,
+    "alpha": 8.0,
+    "sigma": 12.0,
+    "strengths": [
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      1.0
+    ]
+  },
+  "outputs": {
+    "leaderboard_csv": "outputs_waves_gaussian_shading\\_per_run\\run_08\\waves_gaussian_shading_leaderboard.csv",
+    "per_strength_csv": "outputs_waves_gaussian_shading\\_per_run\\run_08\\waves_gaussian_shading_per_strength.csv"
+  },
+  "notes": [
+    "Gaussian shading embeds a smooth random luminance field over the host image.",
+    "Extraction is non-blind via normalized residual against the original image.",
+    "This run contributes to multi-run averaging for final leaderboard outputs."
+  ]
+}

@@ -1,0 +1,24 @@
+$ 'C:\Users\ladha\Desktop\thesis\watermarking methods\gaussian-shading\.venv\Scripts\python.exe' run_gaussian_shading.py --fpr 1e-06 --channel_copy 1 --jpeg_ratio 25 --hw_copy 8 --num 50 --model_path sd2-community/stable-diffusion-2-1-base --chacha
+
+C:\Users\ladha\Desktop\thesis\watermarking methods\gaussian-shading\.venv\lib\site-packages\torchvision\io\image.py:13: UserWarning: Failed to load image Python extension: Could not load this library: C:\Users\ladha\Desktop\thesis\watermarking methods\gaussian-shading\.venv\Lib\site-packages\torchvision\image.pyd
+  warn(f"Failed to load image Python extension: {e}")
+Traceback (most recent call last):
+  File "C:\Users\ladha\Desktop\thesis\watermarking methods\gaussian-shading\external\Gaussian-Shading\run_gaussian_shading.py", line 6, in <module>
+    from inverse_stable_diffusion import InversableStableDiffusionPipeline
+  File "C:\Users\ladha\Desktop\thesis\watermarking methods\gaussian-shading\external\Gaussian-Shading\inverse_stable_diffusion.py", line 13, in <module>
+    from modified_stable_diffusion import ModifiedStableDiffusionPipeline
+  File "C:\Users\ladha\Desktop\thesis\watermarking methods\gaussian-shading\external\Gaussian-Shading\modified_stable_diffusion.py", line 10, in <module>
+    from torchvision.transforms import ToPILImage
+  File "C:\Users\ladha\Desktop\thesis\watermarking methods\gaussian-shading\.venv\lib\site-packages\torchvision\__init__.py", line 5, in <module>
+    from torchvision import datasets, io, models, ops, transforms, utils
+  File "C:\Users\ladha\Desktop\thesis\watermarking methods\gaussian-shading\.venv\lib\site-packages\torchvision\models\__init__.py", line 2, in <module>
+    from .convnext import *
+  File "C:\Users\ladha\Desktop\thesis\watermarking methods\gaussian-shading\.venv\lib\site-packages\torchvision\models\convnext.py", line 8, in <module>
+    from ..ops.misc import Conv2dNormActivation, Permute
+  File "C:\Users\ladha\Desktop\thesis\watermarking methods\gaussian-shading\.venv\lib\site-packages\torchvision\ops\__init__.py", line 30, in <module>
+    _register_custom_op()
+  File "C:\Users\ladha\Desktop\thesis\watermarking methods\gaussian-shading\.venv\lib\site-packages\torchvision\ops\_register_onnx_ops.py", line 12, in _register_custom_op
+    from torch.onnx.symbolic_opset9 import _cast_Long
+ImportError: cannot import name '_cast_Long' from 'torch.onnx.symbolic_opset9' (C:\Users\ladha\Desktop\thesis\watermarking methods\gaussian-shading\.venv\lib\site-packages\torch\onnx\symbolic_opset9.py)
+
+[exit_code] 1

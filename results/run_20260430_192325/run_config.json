@@ -1,0 +1,21 @@
+{
+  "timestamp": "20260430_192325",
+  "repo_dir": "C:\\Users\\ladha\\Desktop\\thesis\\watermarking methods\\gaussian-shading\\external\\Gaussian-Shading",
+  "command": [
+    "C:\\Users\\ladha\\Desktop\\thesis\\watermarking methods\\gaussian-shading\\.venv\\Scripts\\python.exe",
+    "run_gaussian_shading.py",
+    "--fpr",
+    "1e-06",
+    "--channel_copy",
+    "1",
+    "--jpeg_ratio",
+    "25",
+    "--hw_copy",
+    "8",
+    "--num",
+    "50",
+    "--model_path",
+    "sd2-community/stable-diffusion-2-1-base",
+    "--chacha"
+  ]
+}

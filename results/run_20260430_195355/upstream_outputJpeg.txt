@@ -1,0 +1,1 @@
+tpr_detection:1.0      tpr_traceability:1.0      mean_acc:0.99921875      std_acc:0.0017469281074217107      

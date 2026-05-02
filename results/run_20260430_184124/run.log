@@ -1,0 +1,10 @@
+$ python run_gaussian_shading.py --fpr 1e-06 --channel_copy 1 --jpeg_ratio 25 --hw_copy 8 --num 50 --model_path sd2-community/stable-diffusion-2-1-base --chacha
+
+Traceback (most recent call last):
+  File "C:\Users\ladha\Desktop\thesis\watermarking methods\gaussian-shading\external\Gaussian-Shading\run_gaussian_shading.py", line 6, in <module>
+    from inverse_stable_diffusion import InversableStableDiffusionPipeline
+  File "C:\Users\ladha\Desktop\thesis\watermarking methods\gaussian-shading\external\Gaussian-Shading\inverse_stable_diffusion.py", line 5, in <module>
+    from transformers import CLIPFeatureExtractor, CLIPTextModel, CLIPTokenizer
+ImportError: cannot import name 'CLIPFeatureExtractor' from 'transformers' (C:\Users\ladha\AppData\Local\Programs\Python\Python310\lib\site-packages\transformers\__init__.py)
+
+[exit_code] 1

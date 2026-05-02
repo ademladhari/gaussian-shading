@@ -1,0 +1,44 @@
+{
+  "mode": "WAVES-style Gaussian Shading benchmark",
+  "clean_similarity": 1.0,
+  "num_attacks": 26,
+  "excluded_attacks": [
+    "4x_regen_kl_vae",
+    "adv_cls_wm1_wm2_0.04_200_warm",
+    "kl_vae"
+  ],
+  "parameters": {
+    "model_path": "sd2-community/stable-diffusion-2-1-base",
+    "dataset_path": "Gustavosta/Stable-Diffusion-Prompts",
+    "runs": 10,
+    "run_index": 1,
+    "seed": 42,
+    "prompt": "realistic car 3 d render sci - fi car and sci - fi robotic factory structure in the coronation of napoleon painting and digital billboard with point cloud in the middle, unreal engine 5, keyshot, octane, artstation trending, ultra high detail, ultra realistic, cinematic, 8 k, 1 6 k, in style of zaha hadid, in style of nanospace michael menzelincev, in style of lee souder, in plastic, dark atmosphere, tilt shift, depth of field,",
+    "image_length": 512,
+    "guidance_scale": 7.5,
+    "num_inference_steps": 50,
+    "num_inversion_steps": 50,
+    "fpr": 1e-06,
+    "channel_copy": 1,
+    "hw_copy": 8,
+    "user_number": 1000000,
+    "chacha": true,
+    "strengths": [
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      1.0
+    ]
+  },
+  "outputs": {
+    "leaderboard_csv": "outputs_waves_gaussian_shading\\_per_run\\run_01\\waves_gaussian_shading_leaderboard.csv",
+    "per_strength_csv": "outputs_waves_gaussian_shading\\_per_run\\run_01\\waves_gaussian_shading_per_strength.csv"
+  },
+  "notes": [
+    "Uses upstream Gaussian Shading generation + inversion detector (latent-domain).",
+    "Each run uses a fresh seeded watermark and dataset prompt.",
+    "Attacks are applied in image domain using WAVES operators before inversion.",
+    "This run contributes to multi-run averaging for final leaderboard outputs."
+  ]
+}

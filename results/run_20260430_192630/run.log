@@ -1,0 +1,41 @@
+$ 'C:\Users\ladha\Desktop\thesis\watermarking methods\gaussian-shading\.venv\Scripts\python.exe' run_gaussian_shading.py --fpr 1e-06 --channel_copy 1 --jpeg_ratio 25 --hw_copy 8 --num 50 --model_path sd2-community/stable-diffusion-2-1-base --chacha
+
+text_encoder\model.safetensors not found
+
+Fetching 22 files:   0%|          | 0/22 [00:00<?, ?it/s]
+Fetching 22 files: 100%|██████████| 22/22 [00:00<00:00, 43058.65it/s]
+
+  0%|          | 0/50 [00:00<?, ?it/s]Token indices sequence length is longer than the specified maximum sequence length for this model (101 > 77). Running this sequence through the model will result in indexing errors
+The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['incev, in style of lee souder, in plastic, dark atmosphere, tilt shift, depth of field,']
+
+
+  0%|          | 0/50 [00:00<?, ?it/s][A
+  0%|          | 0/50 [00:00<?, ?it/s]
+
+  0%|          | 0/50 [00:03<?, ?it/s]
+Traceback (most recent call last):
+  File "C:\Users\ladha\Desktop\thesis\watermarking methods\gaussian-shading\external\Gaussian-Shading\run_gaussian_shading.py", line 146, in <module>
+    main(args)
+  File "C:\Users\ladha\Desktop\thesis\watermarking methods\gaussian-shading\external\Gaussian-Shading\run_gaussian_shading.py", line 66, in main
+    outputs = pipe(
+  File "C:\Users\ladha\Desktop\thesis\watermarking methods\gaussian-shading\.venv\lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "C:\Users\ladha\Desktop\thesis\watermarking methods\gaussian-shading\external\Gaussian-Shading\modified_stable_diffusion.py", line 181, in __call__
+    noise_pred = self.unet(latent_model_input, t, encoder_hidden_states=text_embeddings).sample
+  File "C:\Users\ladha\Desktop\thesis\watermarking methods\gaussian-shading\.venv\lib\site-packages\torch\nn\modules\module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "C:\Users\ladha\Desktop\thesis\watermarking methods\gaussian-shading\.venv\lib\site-packages\torch\nn\modules\module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "C:\Users\ladha\Desktop\thesis\watermarking methods\gaussian-shading\.venv\lib\site-packages\diffusers\models\unet_2d_condition.py", line 418, in forward
+    sample = self.conv_in(sample)
+  File "C:\Users\ladha\Desktop\thesis\watermarking methods\gaussian-shading\.venv\lib\site-packages\torch\nn\modules\module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "C:\Users\ladha\Desktop\thesis\watermarking methods\gaussian-shading\.venv\lib\site-packages\torch\nn\modules\module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "C:\Users\ladha\Desktop\thesis\watermarking methods\gaussian-shading\.venv\lib\site-packages\torch\nn\modules\conv.py", line 565, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+  File "C:\Users\ladha\Desktop\thesis\watermarking methods\gaussian-shading\.venv\lib\site-packages\torch\nn\modules\conv.py", line 560, in _conv_forward
+    return F.conv2d(
+RuntimeError: Input type (struct c10::Half) and bias type (float) should be the same
+
+[exit_code] 1
